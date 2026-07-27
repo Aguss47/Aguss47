@@ -26,13 +26,9 @@
   <tr>
     <td valign="middle" width="70%">
       <br>
-      <b>Full-Stack Developer & Computer Engineering Student</b> (Class of 2026)<br><br>
-
+      <b>Full-Stack Developer & Computer Engineering Student</b> <br><br>
 I am based in Argentina and passionate about designing and developing scalable web applications, digital solutions, and efficient software systems that solve real-world problems.<br><br>
-
 Currently, I am focused on building professional web applications, e-commerce platforms, administrative systems, and automation solutions. My technical stack includes React, Vite, Tailwind CSS, Node.js, ASP.NET Core, PHP, SQL databases, REST APIs, and modern development practices to create reliable and high-performance products.<br><br>
-
-With experience in Full-Stack development, software solutions, and process digitalization, I enjoy transforming ideas into functional applications while continuously improving my skills in software engineering, cloud technologies, and quality assurance.<br><br>
     </td>
     <td align="center" valign="middle" width="30%">
       <a href="https://postimg.cc/NyFKLkth">
